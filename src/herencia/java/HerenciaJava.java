@@ -21,7 +21,7 @@ public class HerenciaJava {
                 "ALLIUQSARRAC",
                 "RENAULT",
                 "LOGAN",
-                54000000
+                5400000
         );
 
         auto.mostrarDatos();
